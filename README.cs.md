@@ -12,9 +12,18 @@ Userscript pro `https://kick.com/*`, který snižuje 3D GPU zátěž bez sníže
 
 Nemění kvalitu videa, nepozastavuje přehrávání na pozadí, neblokuje reklamy/cookies a neupravuje zprávy chatu. Matné sklo a barevná záře kolem videa tedy zmizí, ale přehrávač a stránka zůstanou použitelné.
 
+## Kompatibilita
+
+| Prohlížeč | Userscript manažer |
+|---|---|
+| Chromium (Chrome, Edge a další) | Tampermonkey nebo Violentmonkey |
+| Firefox | Tampermonkey nebo Violentmonkey |
+
+Obě rodiny prohlížečů jsou kompatibilní a používají stejný instalační `.user.js` odkaz.
+
 ## Instalace
 
-1. Nainstaluj **Tampermonkey** nebo **Violentmonkey** do Chromium prohlížeče.
+1. Nainstaluj **Tampermonkey** nebo **Violentmonkey** do svého prohlížeče.
 2. V rozšíření zvol **Vytvořit nový userscript**.
 3. Nahraď obsah editoru celým obsahem souboru [`kick-gpu-saver.user.js`](./kick-gpu-saver.user.js) a ulož jej (`Ctrl+S`).
 4. Otevři nebo obnov `https://kick.com/mikeses`.

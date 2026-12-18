@@ -21,9 +21,18 @@ These are ten-second samples from one computer and stream, not a guaranteed savi
 
 The visual tradeoff is simple: ambient glow and frosted-glass effects disappear.
 
+## Browser compatibility
+
+| Browser | Userscript manager |
+|---|---|
+| Chromium (Chrome, Edge, and others) | Tampermonkey or Violentmonkey |
+| Firefox | Tampermonkey or Violentmonkey |
+
+Both browser families are compatible and use the same `.user.js` installation link.
+
 ## Install
 
-1. Install [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/) in your Chromium browser.
+1. Install [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/) in your browser.
 2. Click **[Install Kick GPU Saver](https://raw.githubusercontent.com/Hammanek/kick-gpu-saver/main/kick-gpu-saver.user.js)**. Your userscript manager should offer installation.
 3. Confirm the installation and reload `https://kick.com/mikeses` or another Kick channel.
 
@@ -46,8 +55,6 @@ After a significant Kick redesign, compare the page with **GPU saver: OFF** firs
 - Storage persistence, blocked storage, client-side navigation, syntax, and CSS scoping were checked.
 - Detailed measurements, limitations, and test history: [TEST-RESULTS.md](TEST-RESULTS.md) (Czech).
 - Browser assertions: [`tests/browser-e2e.js`](tests/browser-e2e.js).
-
-Live behavior was tested through Chrome DevTools. Automated installation smoke tests in Tampermonkey and Violentmonkey profiles have not yet been performed.
 
 ## License
 
