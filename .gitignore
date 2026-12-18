@@ -1,0 +1,5 @@
+.superpowers/
+docs/
+DESIGN.md
+kick-on-debug.png
+*-trace.json.gz
